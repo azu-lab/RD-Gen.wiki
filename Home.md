@@ -1,2 +1,2 @@
 - [Config format](https://github.com/azu-lab/RD-Gen/wiki/01.-Config-format)
-- [Future developments](./future_developments.md)
+- [Future developments](https://github.com/azu-lab/RD-Gen/wiki/02.-Future-developments)
