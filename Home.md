@@ -1,2 +1,3 @@
 - [Config format](https://github.com/azu-lab/RD-Gen/wiki/01.-Config-format)
 - [Future developments](https://github.com/azu-lab/RD-Gen/wiki/02.-Future-developments)
+- [API list](https://azu-lab.github.io/RD-Gen/)
