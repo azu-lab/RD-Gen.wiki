@@ -1,4 +1,4 @@
-- [01. Combinations](https://github.com/azu-lab/RD-Gen/wiki/01.-Combinations)
+- [01. Batch generation of parameter combinations](https://github.com/azu-lab/RD-Gen/wiki/01.-Combinations)
 - [02. Config format](https://github.com/azu-lab/RD-Gen/wiki/01.-Config-file)
 - [03. Future developments](https://github.com/azu-lab/RD-Gen/wiki/02.-Future-developments)
 - [04. API list (for developer)](https://azu-lab.github.io/RD-Gen/)
